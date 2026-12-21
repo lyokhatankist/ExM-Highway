@@ -1,0 +1,1701 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+<DynamicScene
+	LastId="4199">
+	<TargetNamesForDestroy
+		Names="" />
+
+	<Object
+		Name="Player1"
+		Belong="1100"
+		Prototype="player">
+		<Object
+			Name="MyCar"
+			Belong="1100"
+			Prototype="Ural_Highway01"
+			Pos="3032.000 257.482 2051.000"
+			Rot="0.000 -0.707 0.000 0.707">
+			<Parts />
+
+			<Repository />
+		</Object>
+	</Object>
+
+	<Object
+		Name="ToPreviousMap"
+		Belong="1100"
+		Prototype="genericLocation"
+		Pos="3072.000 255.000 2048.000"
+		Radius="25.000" />
+
+	<Object
+		Flags="21"
+		Name="FromPreviousMap"
+		Belong="1100"
+		Prototype="genericLocation"
+		Pos="3032.000 255.000 2048.000"
+		Radius="10.000" />
+
+	<Object
+		Name="ToNextMap"
+		Belong="1100"
+		Prototype="genericLocation"
+		Pos="1024.000 255.000 2048.000"
+		Radius="25.000" />
+
+	<Object
+		Flags="21"
+		Name="FromNextMap"
+		Belong="1100"
+		Prototype="genericLocation"
+		Pos="1064.000 255.000 2048.000"
+		Radius="10.000" />
+
+	<Object
+		Name="Breakable_Stolb30"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="4095.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb31"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="4000.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb32"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3904.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb33"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3808.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb34"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3712.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb35"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3616.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb36"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3520.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb37"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3424.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb38"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3328.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb39"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3232.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb310"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3136.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb311"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="3040.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb312"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2944.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb313"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2848.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb314"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2752.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb315"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2656.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb316"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2560.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb317"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2464.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb318"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2368.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb319"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2272.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb320"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2176.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb321"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="2080.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb322"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1984.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb323"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1888.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb324"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1792.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb325"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1696.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb326"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1600.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb327"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1504.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb328"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1408.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb329"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1312.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb330"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1216.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb331"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1120.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb332"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="1024.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb333"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="928.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb334"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="832.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb335"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="736.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb336"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="640.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb337"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="544.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb338"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="448.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb339"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="352.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb340"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="256.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb341"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="160.000 255.000 2057.856"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Name="Breakable_Stolb342"
+		Belong="1001"
+		Prototype="Breakable_Stolb3"
+		Pos="64.000 255.000 2058.000"
+		Rot="0.000 0.707 0.000 0.707" />
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb31"
+			NodesNameHierarchy=""
+			PostTiePos="4000.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb30"
+			NodesNameHierarchy=""
+			PostTiePos="4095.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb31"
+			NodesNameHierarchy=""
+			PostTiePos="4000.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb30"
+			NodesNameHierarchy=""
+			PostTiePos="4095.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb32"
+			NodesNameHierarchy=""
+			PostTiePos="3904.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb31"
+			NodesNameHierarchy=""
+			PostTiePos="4000.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb32"
+			NodesNameHierarchy=""
+			PostTiePos="3904.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb31"
+			NodesNameHierarchy=""
+			PostTiePos="4000.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb33"
+			NodesNameHierarchy=""
+			PostTiePos="3808.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb32"
+			NodesNameHierarchy=""
+			PostTiePos="3904.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb33"
+			NodesNameHierarchy=""
+			PostTiePos="3808.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb32"
+			NodesNameHierarchy=""
+			PostTiePos="3904.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb34"
+			NodesNameHierarchy=""
+			PostTiePos="3712.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb33"
+			NodesNameHierarchy=""
+			PostTiePos="3808.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb34"
+			NodesNameHierarchy=""
+			PostTiePos="3712.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb33"
+			NodesNameHierarchy=""
+			PostTiePos="3808.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb35"
+			NodesNameHierarchy=""
+			PostTiePos="3616.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb34"
+			NodesNameHierarchy=""
+			PostTiePos="3712.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb35"
+			NodesNameHierarchy=""
+			PostTiePos="3616.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb34"
+			NodesNameHierarchy=""
+			PostTiePos="3712.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb36"
+			NodesNameHierarchy=""
+			PostTiePos="3520.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb35"
+			NodesNameHierarchy=""
+			PostTiePos="3616.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb36"
+			NodesNameHierarchy=""
+			PostTiePos="3520.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb35"
+			NodesNameHierarchy=""
+			PostTiePos="3616.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb37"
+			NodesNameHierarchy=""
+			PostTiePos="3424.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb36"
+			NodesNameHierarchy=""
+			PostTiePos="3520.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb37"
+			NodesNameHierarchy=""
+			PostTiePos="3424.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb36"
+			NodesNameHierarchy=""
+			PostTiePos="3520.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb38"
+			NodesNameHierarchy=""
+			PostTiePos="3328.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb37"
+			NodesNameHierarchy=""
+			PostTiePos="3424.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb38"
+			NodesNameHierarchy=""
+			PostTiePos="3328.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb37"
+			NodesNameHierarchy=""
+			PostTiePos="3424.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb39"
+			NodesNameHierarchy=""
+			PostTiePos="3232.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb38"
+			NodesNameHierarchy=""
+			PostTiePos="3328.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb39"
+			NodesNameHierarchy=""
+			PostTiePos="3232.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb38"
+			NodesNameHierarchy=""
+			PostTiePos="3328.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb310"
+			NodesNameHierarchy=""
+			PostTiePos="3136.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb39"
+			NodesNameHierarchy=""
+			PostTiePos="3232.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb310"
+			NodesNameHierarchy=""
+			PostTiePos="3136.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb39"
+			NodesNameHierarchy=""
+			PostTiePos="3232.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb311"
+			NodesNameHierarchy=""
+			PostTiePos="3040.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb310"
+			NodesNameHierarchy=""
+			PostTiePos="3136.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb311"
+			NodesNameHierarchy=""
+			PostTiePos="3040.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb310"
+			NodesNameHierarchy=""
+			PostTiePos="3136.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb312"
+			NodesNameHierarchy=""
+			PostTiePos="2944.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb311"
+			NodesNameHierarchy=""
+			PostTiePos="3040.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb312"
+			NodesNameHierarchy=""
+			PostTiePos="2944.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb311"
+			NodesNameHierarchy=""
+			PostTiePos="3040.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb313"
+			NodesNameHierarchy=""
+			PostTiePos="2848.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb312"
+			NodesNameHierarchy=""
+			PostTiePos="2944.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb313"
+			NodesNameHierarchy=""
+			PostTiePos="2848.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb312"
+			NodesNameHierarchy=""
+			PostTiePos="2944.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb314"
+			NodesNameHierarchy=""
+			PostTiePos="2752.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb313"
+			NodesNameHierarchy=""
+			PostTiePos="2848.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb314"
+			NodesNameHierarchy=""
+			PostTiePos="2752.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb313"
+			NodesNameHierarchy=""
+			PostTiePos="2848.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb315"
+			NodesNameHierarchy=""
+			PostTiePos="2656.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb314"
+			NodesNameHierarchy=""
+			PostTiePos="2752.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb315"
+			NodesNameHierarchy=""
+			PostTiePos="2656.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb314"
+			NodesNameHierarchy=""
+			PostTiePos="2752.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb316"
+			NodesNameHierarchy=""
+			PostTiePos="2560.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb315"
+			NodesNameHierarchy=""
+			PostTiePos="2656.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb316"
+			NodesNameHierarchy=""
+			PostTiePos="2560.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb315"
+			NodesNameHierarchy=""
+			PostTiePos="2656.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb317"
+			NodesNameHierarchy=""
+			PostTiePos="2464.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb316"
+			NodesNameHierarchy=""
+			PostTiePos="2560.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb317"
+			NodesNameHierarchy=""
+			PostTiePos="2464.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb316"
+			NodesNameHierarchy=""
+			PostTiePos="2560.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb318"
+			NodesNameHierarchy=""
+			PostTiePos="2368.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb317"
+			NodesNameHierarchy=""
+			PostTiePos="2464.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb318"
+			NodesNameHierarchy=""
+			PostTiePos="2368.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb317"
+			NodesNameHierarchy=""
+			PostTiePos="2464.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb319"
+			NodesNameHierarchy=""
+			PostTiePos="2272.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb318"
+			NodesNameHierarchy=""
+			PostTiePos="2368.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb319"
+			NodesNameHierarchy=""
+			PostTiePos="2272.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb318"
+			NodesNameHierarchy=""
+			PostTiePos="2368.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb320"
+			NodesNameHierarchy=""
+			PostTiePos="2176.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb319"
+			NodesNameHierarchy=""
+			PostTiePos="2272.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb320"
+			NodesNameHierarchy=""
+			PostTiePos="2176.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb319"
+			NodesNameHierarchy=""
+			PostTiePos="2272.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb321"
+			NodesNameHierarchy=""
+			PostTiePos="2080.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb320"
+			NodesNameHierarchy=""
+			PostTiePos="2176.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb321"
+			NodesNameHierarchy=""
+			PostTiePos="2080.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb320"
+			NodesNameHierarchy=""
+			PostTiePos="2176.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb322"
+			NodesNameHierarchy=""
+			PostTiePos="1984.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb321"
+			NodesNameHierarchy=""
+			PostTiePos="2080.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb322"
+			NodesNameHierarchy=""
+			PostTiePos="1984.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb321"
+			NodesNameHierarchy=""
+			PostTiePos="2080.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb323"
+			NodesNameHierarchy=""
+			PostTiePos="1888.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb322"
+			NodesNameHierarchy=""
+			PostTiePos="1984.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb323"
+			NodesNameHierarchy=""
+			PostTiePos="1888.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb322"
+			NodesNameHierarchy=""
+			PostTiePos="1984.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb324"
+			NodesNameHierarchy=""
+			PostTiePos="1792.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb323"
+			NodesNameHierarchy=""
+			PostTiePos="1888.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb324"
+			NodesNameHierarchy=""
+			PostTiePos="1792.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb323"
+			NodesNameHierarchy=""
+			PostTiePos="1888.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb325"
+			NodesNameHierarchy=""
+			PostTiePos="1696.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb324"
+			NodesNameHierarchy=""
+			PostTiePos="1792.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb325"
+			NodesNameHierarchy=""
+			PostTiePos="1696.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb324"
+			NodesNameHierarchy=""
+			PostTiePos="1792.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb326"
+			NodesNameHierarchy=""
+			PostTiePos="1600.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb325"
+			NodesNameHierarchy=""
+			PostTiePos="1696.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb326"
+			NodesNameHierarchy=""
+			PostTiePos="1600.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb325"
+			NodesNameHierarchy=""
+			PostTiePos="1696.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb327"
+			NodesNameHierarchy=""
+			PostTiePos="1504.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb326"
+			NodesNameHierarchy=""
+			PostTiePos="1600.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb327"
+			NodesNameHierarchy=""
+			PostTiePos="1504.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb326"
+			NodesNameHierarchy=""
+			PostTiePos="1600.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb328"
+			NodesNameHierarchy=""
+			PostTiePos="1408.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb327"
+			NodesNameHierarchy=""
+			PostTiePos="1504.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb328"
+			NodesNameHierarchy=""
+			PostTiePos="1408.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb327"
+			NodesNameHierarchy=""
+			PostTiePos="1504.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb329"
+			NodesNameHierarchy=""
+			PostTiePos="1312.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb328"
+			NodesNameHierarchy=""
+			PostTiePos="1408.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb329"
+			NodesNameHierarchy=""
+			PostTiePos="1312.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb328"
+			NodesNameHierarchy=""
+			PostTiePos="1408.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb330"
+			NodesNameHierarchy=""
+			PostTiePos="1216.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb329"
+			NodesNameHierarchy=""
+			PostTiePos="1312.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb330"
+			NodesNameHierarchy=""
+			PostTiePos="1216.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb329"
+			NodesNameHierarchy=""
+			PostTiePos="1312.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb331"
+			NodesNameHierarchy=""
+			PostTiePos="1120.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb330"
+			NodesNameHierarchy=""
+			PostTiePos="1216.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb331"
+			NodesNameHierarchy=""
+			PostTiePos="1120.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb330"
+			NodesNameHierarchy=""
+			PostTiePos="1216.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb332"
+			NodesNameHierarchy=""
+			PostTiePos="1024.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb331"
+			NodesNameHierarchy=""
+			PostTiePos="1120.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb332"
+			NodesNameHierarchy=""
+			PostTiePos="1024.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb331"
+			NodesNameHierarchy=""
+			PostTiePos="1120.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb333"
+			NodesNameHierarchy=""
+			PostTiePos="928.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb332"
+			NodesNameHierarchy=""
+			PostTiePos="1024.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb333"
+			NodesNameHierarchy=""
+			PostTiePos="928.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb332"
+			NodesNameHierarchy=""
+			PostTiePos="1024.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb334"
+			NodesNameHierarchy=""
+			PostTiePos="832.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb333"
+			NodesNameHierarchy=""
+			PostTiePos="928.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb334"
+			NodesNameHierarchy=""
+			PostTiePos="832.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb333"
+			NodesNameHierarchy=""
+			PostTiePos="928.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb335"
+			NodesNameHierarchy=""
+			PostTiePos="736.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb334"
+			NodesNameHierarchy=""
+			PostTiePos="832.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb335"
+			NodesNameHierarchy=""
+			PostTiePos="736.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb334"
+			NodesNameHierarchy=""
+			PostTiePos="832.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb336"
+			NodesNameHierarchy=""
+			PostTiePos="640.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb335"
+			NodesNameHierarchy=""
+			PostTiePos="736.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb336"
+			NodesNameHierarchy=""
+			PostTiePos="640.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb335"
+			NodesNameHierarchy=""
+			PostTiePos="736.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb337"
+			NodesNameHierarchy=""
+			PostTiePos="544.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb336"
+			NodesNameHierarchy=""
+			PostTiePos="640.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb337"
+			NodesNameHierarchy=""
+			PostTiePos="544.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb336"
+			NodesNameHierarchy=""
+			PostTiePos="640.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb338"
+			NodesNameHierarchy=""
+			PostTiePos="448.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb337"
+			NodesNameHierarchy=""
+			PostTiePos="544.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb338"
+			NodesNameHierarchy=""
+			PostTiePos="448.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb337"
+			NodesNameHierarchy=""
+			PostTiePos="544.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb339"
+			NodesNameHierarchy=""
+			PostTiePos="352.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb338"
+			NodesNameHierarchy=""
+			PostTiePos="448.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb339"
+			NodesNameHierarchy=""
+			PostTiePos="352.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb338"
+			NodesNameHierarchy=""
+			PostTiePos="448.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb340"
+			NodesNameHierarchy=""
+			PostTiePos="256.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb339"
+			NodesNameHierarchy=""
+			PostTiePos="352.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb340"
+			NodesNameHierarchy=""
+			PostTiePos="256.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb339"
+			NodesNameHierarchy=""
+			PostTiePos="352.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb341"
+			NodesNameHierarchy=""
+			PostTiePos="160.028 265.771 2056.810"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb340"
+			NodesNameHierarchy=""
+			PostTiePos="256.028 265.771 2056.954"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb341"
+			NodesNameHierarchy=""
+			PostTiePos="160.026 264.785 2058.569"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb340"
+			NodesNameHierarchy=""
+			PostTiePos="256.026 264.785 2058.713"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb342"
+			NodesNameHierarchy=""
+			PostTiePos="64.028 265.771 2056.954"
+			LpName="LP_PART01" />
+
+		<Post
+			ServerObjName="Breakable_Stolb341"
+			NodesNameHierarchy=""
+			PostTiePos="160.028 265.771 2056.810"
+			LpName="LP_PART01" />
+	</Object>
+
+	<Object
+		Belong="-1"
+		Prototype="Cable">
+		<Post
+			ServerObjName="Breakable_Stolb342"
+			NodesNameHierarchy=""
+			PostTiePos="64.026 264.785 2058.713"
+			LpName="LP_PART02" />
+
+		<Post
+			ServerObjName="Breakable_Stolb341"
+			NodesNameHierarchy=""
+			PostTiePos="160.026 264.785 2058.569"
+			LpName="LP_PART02" />
+	</Object>
+
+	<Object
+		Belong="1100"
+		Prototype="someRecollection" />
+</DynamicScene>
