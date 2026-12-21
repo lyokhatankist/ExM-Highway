@@ -1,0 +1,2420 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+<Roads>
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988325156"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988325684"
+		org="4081.991 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988325684"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988326212"
+		BackZLink="RoadNode988325156"
+		org="4064.709 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988326212"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode988326740"
+		BackZLink="RoadNode988325684"
+		org="4047.427 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988326740"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988327268"
+		BackZLink="RoadNode988326212"
+		org="4030.145 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988327268"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988327796"
+		BackZLink="RoadNode988326740"
+		org="4012.863 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988327796"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988328324"
+		BackZLink="RoadNode988327268"
+		org="3995.581 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988328324"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode988328852"
+		BackZLink="RoadNode988327796"
+		org="3978.298 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988328852"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988329380"
+		BackZLink="RoadNode988328324"
+		org="3961.016 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988329380"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988329908"
+		BackZLink="RoadNode988328852"
+		org="3943.734 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988329908"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988330436"
+		BackZLink="RoadNode988329380"
+		org="3926.452 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988330436"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988330964"
+		BackZLink="RoadNode988329908"
+		org="3909.170 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988330964"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988331492"
+		BackZLink="RoadNode988330436"
+		org="3891.887 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988331492"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988915588"
+		BackZLink="RoadNode988330964"
+		org="3874.605 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988915588"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988916116"
+		BackZLink="RoadNode988331492"
+		org="3857.074 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988916116"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988916644"
+		BackZLink="RoadNode988915588"
+		org="3839.542 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988916644"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988917172"
+		BackZLink="RoadNode988916116"
+		org="3822.010 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988917172"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988917700"
+		BackZLink="RoadNode988916644"
+		org="3804.479 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988917700"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988918228"
+		BackZLink="RoadNode988917172"
+		org="3786.947 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988918228"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988918756"
+		BackZLink="RoadNode988917700"
+		org="3769.416 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988918756"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988919284"
+		BackZLink="RoadNode988918228"
+		org="3751.884 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988919284"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988919812"
+		BackZLink="RoadNode988918756"
+		org="3734.353 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988919812"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988920340"
+		BackZLink="RoadNode988919284"
+		org="3716.821 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988920340"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode988989020"
+		BackZLink="RoadNode988919812"
+		org="3699.290 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988989020"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode988989548"
+		BackZLink="RoadNode988920340"
+		org="3681.758 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode988989548"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989002748"
+		BackZLink="RoadNode988989020"
+		org="3664.227 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989002748"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989003276"
+		BackZLink="RoadNode988989548"
+		org="3647.121 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989003276"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989003804"
+		BackZLink="RoadNode989002748"
+		org="3630.016 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989003804"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989004332"
+		BackZLink="RoadNode989003276"
+		org="3612.910 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989004332"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989004860"
+		BackZLink="RoadNode989003804"
+		org="3595.805 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989004860"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989005388"
+		BackZLink="RoadNode989004332"
+		org="3578.700 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989005388"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989040036"
+		BackZLink="RoadNode989004860"
+		org="3561.594 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989040036"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989040564"
+		BackZLink="RoadNode989005388"
+		org="3544.489 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989040564"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode989041092"
+		BackZLink="RoadNode989040036"
+		org="3527.384 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989041092"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989041620"
+		BackZLink="RoadNode989040564"
+		org="3510.279 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989041620"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989042148"
+		BackZLink="RoadNode989041092"
+		org="3493.174 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989042148"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989042676"
+		BackZLink="RoadNode989041620"
+		org="3476.070 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989042676"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989055876"
+		BackZLink="RoadNode989042148"
+		org="3458.966 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989055876"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989056404"
+		BackZLink="RoadNode989042676"
+		org="3442.875 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989056404"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989073620"
+		BackZLink="RoadNode989055876"
+		org="3426.785 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989073620"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989074148"
+		BackZLink="RoadNode989056404"
+		org="3410.695 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989074148"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989074676"
+		BackZLink="RoadNode989073620"
+		org="3394.604 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989074676"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989075204"
+		BackZLink="RoadNode989074148"
+		org="3378.513 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989075204"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989075732"
+		BackZLink="RoadNode989074676"
+		org="3362.423 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989075732"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989076260"
+		BackZLink="RoadNode989075204"
+		org="3346.332 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989076260"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989076788"
+		BackZLink="RoadNode989075732"
+		org="3330.241 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989076788"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989077316"
+		BackZLink="RoadNode989076260"
+		org="3314.151 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989077316"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989077844"
+		BackZLink="RoadNode989076788"
+		org="3298.060 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989077844"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989078372"
+		BackZLink="RoadNode989077316"
+		org="3281.970 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989078372"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989078900"
+		BackZLink="RoadNode989077844"
+		org="3265.880 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989078900"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989079428"
+		BackZLink="RoadNode989078372"
+		org="3249.791 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989079428"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989094764"
+		BackZLink="RoadNode989078900"
+		org="3233.701 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989094764"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989095292"
+		BackZLink="RoadNode989079428"
+		org="3217.673 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989095292"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989095820"
+		BackZLink="RoadNode989094764"
+		org="3201.644 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989095820"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989096348"
+		BackZLink="RoadNode989095292"
+		org="3185.615 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989096348"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989096876"
+		BackZLink="RoadNode989095820"
+		org="3169.585 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989096876"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989097404"
+		BackZLink="RoadNode989096348"
+		org="3153.556 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989097404"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989097932"
+		BackZLink="RoadNode989096876"
+		org="3137.527 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989097932"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989098460"
+		BackZLink="RoadNode989097404"
+		org="3121.497 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989098460"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode989098988"
+		BackZLink="RoadNode989097932"
+		org="3105.468 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989098988"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode989099516"
+		BackZLink="RoadNode989098460"
+		org="3089.439 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode989099516"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode994724020"
+		BackZLink="RoadNode989098988"
+		org="3073.411 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994724020"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode994724548"
+		BackZLink="RoadNode989099516"
+		org="3056.771 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994724548"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode994725076"
+		BackZLink="RoadNode994724020"
+		org="3040.131 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994725076"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode994725604"
+		BackZLink="RoadNode994724548"
+		org="3023.490 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994725604"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode994726132"
+		BackZLink="RoadNode994725076"
+		org="3006.850 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994726132"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode994726660"
+		BackZLink="RoadNode994725604"
+		org="2990.209 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994726660"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode994727188"
+		BackZLink="RoadNode994726132"
+		org="2973.568 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994727188"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode994727716"
+		BackZLink="RoadNode994726660"
+		org="2956.927 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994727716"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode994728244"
+		BackZLink="RoadNode994727188"
+		org="2940.286 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994728244"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode994728772"
+		BackZLink="RoadNode994727716"
+		org="2923.646 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994728772"
+		roadset="road_old_highway"
+		skinNumber="0"
+		FwdZLink="RoadNode994729300"
+		BackZLink="RoadNode994728244"
+		org="2907.005 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994729300"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode994729828"
+		BackZLink="RoadNode994728772"
+		org="2890.365 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode994729828"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995298316"
+		BackZLink="RoadNode994729300"
+		org="2873.725 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995298316"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995298844"
+		BackZLink="RoadNode994729828"
+		org="2857.634 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995298844"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995299372"
+		BackZLink="RoadNode995298316"
+		org="2841.543 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995299372"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995299900"
+		BackZLink="RoadNode995298844"
+		org="2825.451 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995299900"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995300428"
+		BackZLink="RoadNode995299372"
+		org="2809.360 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995300428"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995300956"
+		BackZLink="RoadNode995299900"
+		org="2793.268 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995300956"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995301484"
+		BackZLink="RoadNode995300428"
+		org="2777.177 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995301484"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995302012"
+		BackZLink="RoadNode995300956"
+		org="2761.085 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995302012"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995302540"
+		BackZLink="RoadNode995301484"
+		org="2744.993 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995302540"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995303068"
+		BackZLink="RoadNode995302012"
+		org="2728.902 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995303068"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995303596"
+		BackZLink="RoadNode995302540"
+		org="2712.811 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995303596"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995304124"
+		BackZLink="RoadNode995303068"
+		org="2696.720 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995304124"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995385476"
+		BackZLink="RoadNode995303596"
+		org="2680.630 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995385476"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995386004"
+		BackZLink="RoadNode995304124"
+		org="2663.632 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995386004"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995386532"
+		BackZLink="RoadNode995385476"
+		org="2646.634 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995386532"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995387060"
+		BackZLink="RoadNode995386004"
+		org="2629.635 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995387060"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode995387588"
+		BackZLink="RoadNode995386532"
+		org="2612.637 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995387588"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995388116"
+		BackZLink="RoadNode995387060"
+		org="2595.638 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995388116"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995388644"
+		BackZLink="RoadNode995387588"
+		org="2578.640 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995388644"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995389172"
+		BackZLink="RoadNode995388116"
+		org="2561.641 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995389172"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode995389700"
+		BackZLink="RoadNode995388644"
+		org="2544.643 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995389700"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995390228"
+		BackZLink="RoadNode995389172"
+		org="2527.644 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995390228"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode995390756"
+		BackZLink="RoadNode995389700"
+		org="2510.646 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode995390756"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode990576044"
+		BackZLink="RoadNode995390228"
+		org="2493.648 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode990576044"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode990576572"
+		BackZLink="RoadNode995390756"
+		org="2477.409 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode990576572"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode990577100"
+		BackZLink="RoadNode990576044"
+		org="2461.171 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode990577100"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode990577628"
+		BackZLink="RoadNode990576572"
+		org="2444.932 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode990577628"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode990578156"
+		BackZLink="RoadNode990577100"
+		org="2428.693 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode990578156"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode990578684"
+		BackZLink="RoadNode990577628"
+		org="2412.454 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode990578684"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode990579212"
+		BackZLink="RoadNode990578156"
+		org="2396.215 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode990579212"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode990579740"
+		BackZLink="RoadNode990578684"
+		org="2379.976 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode990579740"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991112556"
+		BackZLink="RoadNode990579212"
+		org="2363.737 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991112556"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991113084"
+		BackZLink="RoadNode990579740"
+		org="2345.545 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991113084"
+		roadset="road_old_highway"
+		skinNumber="0"
+		FwdZLink="RoadNode991113612"
+		BackZLink="RoadNode991112556"
+		org="2327.353 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991113612"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991114140"
+		BackZLink="RoadNode991113084"
+		org="2309.161 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991114140"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991114668"
+		BackZLink="RoadNode991113612"
+		org="2290.969 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991114668"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991115196"
+		BackZLink="RoadNode991114140"
+		org="2272.777 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991115196"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991115724"
+		BackZLink="RoadNode991114668"
+		org="2254.585 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991115724"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991123644"
+		BackZLink="RoadNode991115196"
+		org="2236.394 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991123644"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991124172"
+		BackZLink="RoadNode991115724"
+		org="2219.460 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991124172"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991124700"
+		BackZLink="RoadNode991123644"
+		org="2202.526 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991124700"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991125228"
+		BackZLink="RoadNode991124172"
+		org="2185.592 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991125228"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991142444"
+		BackZLink="RoadNode991124700"
+		org="2168.658 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991142444"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991142972"
+		BackZLink="RoadNode991125228"
+		org="2151.724 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991142972"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991143500"
+		BackZLink="RoadNode991142444"
+		org="2134.790 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991143500"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991144028"
+		BackZLink="RoadNode991142972"
+		org="2117.857 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991144028"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991153004"
+		BackZLink="RoadNode991143500"
+		org="2100.924 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991153004"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991153532"
+		BackZLink="RoadNode991144028"
+		org="2083.955 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991153532"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode991154060"
+		BackZLink="RoadNode991153004"
+		org="2066.986 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991154060"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991154588"
+		BackZLink="RoadNode991153532"
+		org="2050.016 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991154588"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991155116"
+		BackZLink="RoadNode991154060"
+		org="2033.046 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991155116"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991155644"
+		BackZLink="RoadNode991154588"
+		org="2016.077 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991155644"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991156172"
+		BackZLink="RoadNode991155116"
+		org="1999.107 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991156172"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991198212"
+		BackZLink="RoadNode991155644"
+		org="1982.139 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991198212"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode991198740"
+		BackZLink="RoadNode991156172"
+		org="1964.794 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991198740"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991199268"
+		BackZLink="RoadNode991198212"
+		org="1947.448 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991199268"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991199796"
+		BackZLink="RoadNode991198740"
+		org="1930.102 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991199796"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991200324"
+		BackZLink="RoadNode991199268"
+		org="1912.756 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991200324"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991200852"
+		BackZLink="RoadNode991199796"
+		org="1895.410 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991200852"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode991201380"
+		BackZLink="RoadNode991200324"
+		org="1878.064 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991201380"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode991201908"
+		BackZLink="RoadNode991200852"
+		org="1860.718 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode991201908"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958054348"
+		BackZLink="RoadNode991201380"
+		org="1843.373 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958054348"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958054876"
+		BackZLink="RoadNode991201908"
+		org="1826.265 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958054876"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958055404"
+		BackZLink="RoadNode958054348"
+		org="1809.157 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958055404"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958055932"
+		BackZLink="RoadNode958054876"
+		org="1792.049 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958055932"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958056460"
+		BackZLink="RoadNode958055404"
+		org="1774.940 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958056460"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958056988"
+		BackZLink="RoadNode958055932"
+		org="1757.832 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958056988"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958057516"
+		BackZLink="RoadNode958056460"
+		org="1740.724 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958057516"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958058044"
+		BackZLink="RoadNode958056988"
+		org="1723.616 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958058044"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958058572"
+		BackZLink="RoadNode958057516"
+		org="1706.508 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958058572"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958059100"
+		BackZLink="RoadNode958058044"
+		org="1689.400 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958059100"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958545396"
+		BackZLink="RoadNode958058572"
+		org="1672.291 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958545396"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958545924"
+		BackZLink="RoadNode958059100"
+		org="1655.870 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958545924"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958546452"
+		BackZLink="RoadNode958545396"
+		org="1639.449 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958546452"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958546980"
+		BackZLink="RoadNode958545924"
+		org="1623.027 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958546980"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958547508"
+		BackZLink="RoadNode958546452"
+		org="1606.606 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958547508"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958548036"
+		BackZLink="RoadNode958546980"
+		org="1590.185 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958548036"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958548564"
+		BackZLink="RoadNode958547508"
+		org="1573.764 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958548564"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958549092"
+		BackZLink="RoadNode958548036"
+		org="1557.342 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958549092"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958574756"
+		BackZLink="RoadNode958548564"
+		org="1540.921 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958574756"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958575284"
+		BackZLink="RoadNode958549092"
+		org="1524.712 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958575284"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958575812"
+		BackZLink="RoadNode958574756"
+		org="1508.503 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958575812"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958576340"
+		BackZLink="RoadNode958575284"
+		org="1492.293 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958576340"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958576868"
+		BackZLink="RoadNode958575812"
+		org="1476.084 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958576868"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode958577396"
+		BackZLink="RoadNode958576340"
+		org="1459.875 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958577396"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958577924"
+		BackZLink="RoadNode958576868"
+		org="1443.666 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958577924"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958585844"
+		BackZLink="RoadNode958577396"
+		org="1427.456 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958585844"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958586372"
+		BackZLink="RoadNode958577924"
+		org="1411.242 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958586372"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958586900"
+		BackZLink="RoadNode958585844"
+		org="1395.027 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958586900"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode958587428"
+		BackZLink="RoadNode958586372"
+		org="1378.813 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode958587428"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode959124836"
+		BackZLink="RoadNode958586900"
+		org="1362.599 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959124836"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959125364"
+		BackZLink="RoadNode958587428"
+		org="1346.384 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959125364"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode959125892"
+		BackZLink="RoadNode959124836"
+		org="1330.170 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959125892"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode959133812"
+		BackZLink="RoadNode959125364"
+		org="1313.955 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959133812"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode959134340"
+		BackZLink="RoadNode959125892"
+		org="1296.255 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959134340"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959134868"
+		BackZLink="RoadNode959133812"
+		org="1278.556 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959134868"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959135396"
+		BackZLink="RoadNode959134340"
+		org="1260.856 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959135396"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959135924"
+		BackZLink="RoadNode959134868"
+		org="1243.157 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959135924"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode959136452"
+		BackZLink="RoadNode959135396"
+		org="1225.457 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959136452"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959136980"
+		BackZLink="RoadNode959135924"
+		org="1207.758 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959136980"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959162356"
+		BackZLink="RoadNode959136452"
+		org="1190.058 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959162356"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode959162884"
+		BackZLink="RoadNode959136980"
+		org="1172.752 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959162884"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959163412"
+		BackZLink="RoadNode959162356"
+		org="1155.446 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959163412"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959163940"
+		BackZLink="RoadNode959162884"
+		org="1138.139 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959163940"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959164468"
+		BackZLink="RoadNode959163412"
+		org="1120.833 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959164468"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959164996"
+		BackZLink="RoadNode959163940"
+		org="1103.526 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959164996"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959165524"
+		BackZLink="RoadNode959164468"
+		org="1086.220 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959165524"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959173444"
+		BackZLink="RoadNode959164996"
+		org="1068.914 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959173444"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959173972"
+		BackZLink="RoadNode959165524"
+		org="1052.600 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959173972"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959174500"
+		BackZLink="RoadNode959173444"
+		org="1036.286 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959174500"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode959175028"
+		BackZLink="RoadNode959173972"
+		org="1019.972 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959175028"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode959175556"
+		BackZLink="RoadNode959174500"
+		org="1003.658 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959175556"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode959192772"
+		BackZLink="RoadNode959175028"
+		org="987.344 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959192772"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode959193300"
+		BackZLink="RoadNode959175556"
+		org="971.031 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode959193300"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955325564"
+		BackZLink="RoadNode959192772"
+		org="954.717 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955325564"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955326092"
+		BackZLink="RoadNode959193300"
+		org="938.401 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955326092"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955326620"
+		BackZLink="RoadNode955325564"
+		org="922.084 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955326620"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955327148"
+		BackZLink="RoadNode955326092"
+		org="905.768 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955327148"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955327676"
+		BackZLink="RoadNode955326620"
+		org="889.452 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955327676"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955328204"
+		BackZLink="RoadNode955327148"
+		org="873.136 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955328204"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955328732"
+		BackZLink="RoadNode955327676"
+		org="856.820 0.000 2047.980"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955328732"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955329260"
+		BackZLink="RoadNode955328204"
+		org="840.503 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955329260"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955813444"
+		BackZLink="RoadNode955328732"
+		org="824.187 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955813444"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955813972"
+		BackZLink="RoadNode955329260"
+		org="807.398 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955813972"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955814500"
+		BackZLink="RoadNode955813444"
+		org="790.609 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955814500"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode955815028"
+		BackZLink="RoadNode955813972"
+		org="773.820 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955815028"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955815556"
+		BackZLink="RoadNode955814500"
+		org="757.031 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955815556"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955816084"
+		BackZLink="RoadNode955815028"
+		org="740.243 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955816084"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955816612"
+		BackZLink="RoadNode955815556"
+		org="723.454 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955816612"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955817140"
+		BackZLink="RoadNode955816084"
+		org="706.665 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955817140"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955843572"
+		BackZLink="RoadNode955816612"
+		org="689.876 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955843572"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955844100"
+		BackZLink="RoadNode955817140"
+		org="672.512 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955844100"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955844628"
+		BackZLink="RoadNode955843572"
+		org="655.148 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955844628"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955845156"
+		BackZLink="RoadNode955844100"
+		org="637.784 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955845156"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955845684"
+		BackZLink="RoadNode955844628"
+		org="620.420 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955845684"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955846212"
+		BackZLink="RoadNode955845156"
+		org="603.056 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955846212"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955846740"
+		BackZLink="RoadNode955845684"
+		org="585.693 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955846740"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955847268"
+		BackZLink="RoadNode955846212"
+		org="568.329 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955847268"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955856244"
+		BackZLink="RoadNode955846740"
+		org="550.965 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955856244"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955856772"
+		BackZLink="RoadNode955847268"
+		org="532.455 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955856772"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955857300"
+		BackZLink="RoadNode955856244"
+		org="513.945 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955857300"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955857828"
+		BackZLink="RoadNode955856772"
+		org="495.435 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955857828"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode955858356"
+		BackZLink="RoadNode955857300"
+		org="476.925 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955858356"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode955858884"
+		BackZLink="RoadNode955857828"
+		org="458.415 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode955858884"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956402628"
+		BackZLink="RoadNode955858356"
+		org="439.906 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956402628"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956403156"
+		BackZLink="RoadNode955858884"
+		org="422.333 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956403156"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956403684"
+		BackZLink="RoadNode956402628"
+		org="404.760 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956403684"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956404212"
+		BackZLink="RoadNode956403156"
+		org="387.187 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956404212"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956404740"
+		BackZLink="RoadNode956403684"
+		org="369.614 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956404740"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956405268"
+		BackZLink="RoadNode956404212"
+		org="352.041 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956405268"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956405796"
+		BackZLink="RoadNode956404740"
+		org="334.468 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956405796"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956413716"
+		BackZLink="RoadNode956405268"
+		org="316.895 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956413716"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956430932"
+		BackZLink="RoadNode956405796"
+		org="300.602 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956430932"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956431460"
+		BackZLink="RoadNode956413716"
+		org="284.309 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956431460"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956431988"
+		BackZLink="RoadNode956430932"
+		org="268.015 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956431988"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956432516"
+		BackZLink="RoadNode956431460"
+		org="251.722 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956432516"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956433044"
+		BackZLink="RoadNode956431988"
+		org="235.429 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956433044"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956433572"
+		BackZLink="RoadNode956432516"
+		org="219.136 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956433572"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956441492"
+		BackZLink="RoadNode956433044"
+		org="202.843 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956441492"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956442020"
+		BackZLink="RoadNode956433572"
+		org="186.083 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956442020"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956442548"
+		BackZLink="RoadNode956441492"
+		org="169.324 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956442548"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956443076"
+		BackZLink="RoadNode956442020"
+		org="152.564 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956443076"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956443604"
+		BackZLink="RoadNode956442548"
+		org="135.804 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956443604"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956444132"
+		BackZLink="RoadNode956443076"
+		org="119.045 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956444132"
+		roadset="road_old_highway"
+		skinNumber="3"
+		FwdZLink="RoadNode956468452"
+		BackZLink="RoadNode956443604"
+		org="102.285 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956468452"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956468980"
+		BackZLink="RoadNode956444132"
+		org="83.198 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956468980"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956469508"
+		BackZLink="RoadNode956468452"
+		org="64.110 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956469508"
+		roadset="road_old_highway"
+		skinNumber="2"
+		FwdZLink="RoadNode956470036"
+		BackZLink="RoadNode956468980"
+		org="45.022 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956470036"
+		roadset="road_old_highway"
+		skinNumber="1"
+		FwdZLink="RoadNode956470564"
+		BackZLink="RoadNode956469508"
+		org="25.934 0.000 2048.000"
+		ModelNum="0" />
+
+	<RoadNode
+		class="RoadNode"
+		name="RoadNode956470564"
+		roadset="road_old_highway"
+		skinNumber="1"
+		BackZLink="RoadNode956470036"
+		org="6.847 0.000 2048.000"
+		ModelNum="0" />
+</Roads>

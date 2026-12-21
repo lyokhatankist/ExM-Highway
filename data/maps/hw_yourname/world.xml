@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="windows-1251" standalone="yes" ?>
+<World
+	name="Object612"
+	class="SgNode"
+	LastId="261685663">
+	<Node
+		name="Object261685656"
+		class="SgAnimatedModelNode"
+		org="1044.000 0.000 2048.000"
+		orgRel="1"
+		rot="0.0000 -0.7071 0.0000 0.7071"
+		scale="0.750 0.750 0.750"
+		id="exit"
+		ndmAction="0" />
+
+	<Node
+		name="Object261685657"
+		class="SgAnimatedModelNode"
+		org="3052.000 0.000 2048.000"
+		orgRel="1"
+		rot="0.0000 0.7071 0.0000 0.7071"
+		scale="0.750 0.750 0.750"
+		id="exit"
+		ndmAction="0" />
+</World>
